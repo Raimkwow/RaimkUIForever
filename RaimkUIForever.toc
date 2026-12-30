@@ -1,0 +1,44 @@
+## Interface: 16001
+## Title: RaimkUIForever
+## Notes: A lightweight, configurable interface companion for World of Warcraft: Forever.
+## Author: RaimkEU
+## Version: 1.6.0
+## X-License: All Rights Reserved
+## X-Copyright: Copyright (c) 2026 RaimkEU
+## X-Curse-Project-ID: 1797332
+## IconTexture: Interface\AddOns\RaimkUIForever\media\raimk-icon.tga
+## SavedVariables: RaimkUIForeverDB
+
+Core.lua
+Compat.lua
+RaimkAuraKit.lua
+Profiles.lua
+Layout.lua
+FrameBorder.lua
+FrameColors.lua
+ArtCatalog.lua
+Modules\Hud.lua
+Modules\Minimap.lua
+Modules\UnitFrames\Parts.lua
+Modules\UnitFrames\Layouts.lua
+Modules\UnitFrames\Skin.lua
+Modules\UnitFrames\Glow.lua
+Modules\UnitFrames\Bars.lua
+Modules\UnitFrames\Engine.lua
+Modules\UnitFrames\Status.lua
+Modules\Appearance.lua
+Modules\CastBars.lua
+Modules\Totems.lua
+Modules\DruidMana.lua
+Modules\Graphics.lua
+Modules\GraphicsCommands.lua
+Modules\GraphicsDisplay.lua
+Modules\QualityOfLife.lua
+Modules\Bags.lua
+Modules\BagWindow.lua
+Modules\ItemCounts.lua
+Modules\ActionBars.lua
+Modules\Flyouts.lua
+Modules\Auras.lua
+Modules\PvPGroup.lua
+Options.lua

@@ -1,0 +1,36 @@
+RaimkUIForever
+Copyright (c) 2026 RaimkEU. All rights reserved.
+
+This addon, including its code, textures and logo, is the work of RaimkEU
+unless stated otherwise below.
+
+You may download and use this addon for personal use in World of Warcraft.
+
+You may not, without written permission from the author:
+  - redistribute or re-upload this addon, in whole or in part, on any site
+    or service;
+  - publish modified versions of it;
+  - present it, or any part of it, as your own work.
+
+Exceptions
+  - Portions of the unit frame code are adapted from third-party work and
+    remain under their own license. See licenses/THIRD-PARTY-NOTICES.txt.
+  - World of Warcraft and its game artwork are property of
+    Blizzard Entertainment.
+
+The official download page is the RaimkUIForever project on CurseForge.
+
+Source code on GitHub
+  The source code is published on GitHub for viewing only. Publishing it
+  there grants no open source license. The terms above apply to it, except
+  for the rights that GitHub's Terms of Service give to its users.
+
+------------------------------------------------------------------------
+Resumen en español
+  Copyright (c) 2026 RaimkEU. Todos los derechos reservados.
+  Puedes descargar y usar este addon para uso personal en World of Warcraft.
+  Sin permiso escrito del autor no puedes redistribuirlo ni volver a subirlo,
+  entero o en parte, publicar versiones modificadas ni presentarlo como tuyo.
+  El codigo se publica en GitHub solo para consulta.
+  Las partes adaptadas de terceros conservan su propia licencia. Ver
+  licenses/THIRD-PARTY-NOTICES.txt.
